@@ -27,9 +27,9 @@
 ## Action Items
 | Task | Assigned to | Due Date |
 |------|-------------|----------|
-| Product backlog | Daniel, Heiby | Oct. 21st 5:00pm |
-| UI Mockups | Cameron, Ethan | Oct. 21st 5:00pm |
-| OO Analysis | Gaurang, Michelle | Oct. 21st 5:00pm |
+| Product Backlog | Daniel, Heiby | Oct. 21 5:00pm |
+| UI Mockups | Cameron, Ethan | Oct. 21 5:00pm |
+| OO Analysis | Gaurang, Michelle | Oct. 21 5:00pm |
 
 ## Next Meeting
-October 9th, 2025
+October 09, 2025
