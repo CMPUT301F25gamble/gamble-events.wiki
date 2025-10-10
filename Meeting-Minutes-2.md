@@ -19,7 +19,7 @@
 * Clarified questions we have about the project
 
 ## Action Items
-Same as meeting minutes 1
+Same as [Meeting Minutes 1](https://github.com/CMPUT301F25gamble/gamble-events/wiki/Meeting-Minutes-1)
 
 ## Next Meeting
 October 11, 2025
