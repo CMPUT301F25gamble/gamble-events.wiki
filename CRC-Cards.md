@@ -1,4 +1,4 @@
-# Class Name
+# Abstract Class: User
 | Responsibilities | Collaborators |
 |------------------|---------------|
-| responsibility 1 | Collab 1, Collab 2, ...|
+| Role label (entrant, organizer, and admin) | Collab 1, Collab 2, ...|
