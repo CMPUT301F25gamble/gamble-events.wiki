@@ -3,6 +3,4 @@
 ![](https://github.com/CMPUT301F25gamble/gamble-events/blob/main/wiki_images/CRC%20Cards/CRC%20Cards%203.png)
 ![](https://github.com/CMPUT301F25gamble/gamble-events/blob/main/wiki_images/CRC%20Cards/CRC%20Cards%204.png)
 ![](https://github.com/CMPUT301F25gamble/gamble-events/blob/main/wiki_images/CRC%20Cards/CRC%20Cards%205.png)
-![](https://github.com/CMPUT301F25gamble/gamble-events/blob/main/wiki_images/CRC%20Cards/CRC%20Cards%206.png)
-![](https://github.com/CMPUT301F25gamble/gamble-events/blob/main/wiki_images/CRC%20Cards/CRC%20Cards%207.png)
-![](https://github.com/CMPUT301F25gamble/gamble-events/blob/main/wiki_images/CRC%20Cards/CRC%20Cards%208.png)
+
