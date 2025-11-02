@@ -1,7 +1,7 @@
 # Meeting Minutes
 * Date: October 19, 2025
 * Time: 7:00PM - 8:15PM
-* Location: Online via Discord
+* Location: Online
 
 ## Attendance
 - [x] Cameron
