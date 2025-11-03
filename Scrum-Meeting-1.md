@@ -4,12 +4,12 @@
 * Location: Online
 
 ## Attendance
-- [ ] Cameron
-- [ ] Daniel
-- [ ] Ethan
-- [ ] Gaurang
-- [ ] Heiby
-- [ ] Michelle
+- [X] Cameron
+- [X] Daniel
+- [X] Ethan
+- [X] Gaurang
+- [X] Heiby
+- [X] Michelle
 
 ## Agenda
 1. Discuss individual progress
