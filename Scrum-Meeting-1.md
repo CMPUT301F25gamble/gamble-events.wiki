@@ -20,5 +20,5 @@
 | Ethan | worked on nav bar, profile UI fragment | finish up profile UI, other screens, and make them functional | coursework from other class |
 | Michelle | worked on UML class diagram and some xml files | work on documentation for all the xml files and class creation with Cameron, finish up backlog tasks | other projects | 
 | Daniel | wrote some database methods, checked out Heiby's PR, debugged integration tests | finish database functions and other tasks | coursework from other classes |
-| Gaurang | worked on most implementation in User, Event, and Database classes | figure out how to add poster images and zxing library for QR code| difficulty of Firebase |
+| Gaurang | worked on most implementation in User, Event, EntrantList and Database classes | figure out how to add poster images and zxing library for QR code| difficulty of Firebase |
 | Heiby | worked on deleting users and wrote unit tests | continue working on the tasks | difficulty of writing tests for database methods |
