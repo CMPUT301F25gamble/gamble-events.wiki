@@ -15,10 +15,10 @@
 1. 
 
 ## Decisions Made
-* 
+* Meet again on November 7th to finalize submission
 
 ## Action Items
 * 
 
 ## Next Meeting
-November 10th, 2025 (Tentative)
+November 7th, 2025 (Tentative)
