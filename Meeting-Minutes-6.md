@@ -23,7 +23,7 @@
 * Daniel: finish up join waitlist and view entrant list features, work on event posters, finalize backlog
 * Ethan: help Cameron, update Figma
 * Gaurang: finish up Javadoc, continue working on testing
-* Heiby: merge PRs to main and make sure the app works, organize folders to follow MV pattern
+* Heiby: merge PRs to main and make sure the app works, organize folders to follow MVC pattern
 * Michelle: finish up UML diagram, finalize backlog and documentation, work on create/edit event feature
 
 ## Next Meeting
