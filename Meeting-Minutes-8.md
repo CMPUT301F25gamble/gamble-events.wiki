@@ -26,4 +26,4 @@
 * As per the [product backlog](https://github.com/orgs/CMPUT301F25gamble/projects/2/views/1)
 
 ## Next Meeting
-Nov 16, 2025 (Tentative)
+November 16, 2025 (Tentative)
