@@ -13,6 +13,7 @@ Welcome to the gamble-events wiki!
 ## Documentation
 * [CRC Cards](https://github.com/CMPUT301F25gamble/gamble-events/wiki/CRC-Cards)
 * [Database Design](https://github.com/CMPUT301F25gamble/gamble-events/wiki/Database-Design)
+* [Product Backlog](https://github.com/orgs/CMPUT301F25gamble/projects/2)
 * UI Mockup Storyboard
    * [Halfway Checkpoint](https://github.com/CMPUT301F25gamble/gamble-events/wiki/Halfway-Checkpoint-UI-Storyboard)
    * [Initial](https://github.com/CMPUT301F25gamble/gamble-events/wiki/Initial-UI-Mockup-Storyboard)
@@ -30,3 +31,4 @@ Welcome to the gamble-events wiki!
 * [Meeting 5](https://github.com/CMPUT301F25gamble/gamble-events/wiki/Meeting-Minutes-5)
 * [Meeting 6](https://github.com/CMPUT301F25gamble/gamble-events/wiki/Meeting-Minutes-6)
 * [Meeting 7](https://github.com/CMPUT301F25gamble/gamble-events/wiki/Meeting-Minutes-7)
+* [Meeting 8](https://github.com/CMPUT301F25gamble/gamble-events/wiki/Meeting-Minutes-8)
