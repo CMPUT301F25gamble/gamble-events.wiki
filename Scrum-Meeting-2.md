@@ -1,6 +1,6 @@
 # Scrum Meeting 2
 * Date: November 12, 2025
-* Duration: 
+* Duration: 10 minutes
 * Location: Online
 
 ## Attendance
