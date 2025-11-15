@@ -24,6 +24,7 @@ Welcome to the gamble-events wiki!
 * [Scrum Meeting 2](https://github.com/CMPUT301F25gamble/gamble-events/wiki/Scrum-Meeting-2)
 * [Scrum Meeting 3](https://github.com/CMPUT301F25gamble/gamble-events/wiki/Scrum-Meeting-3)
 * [Scrum Meeting 4](https://github.com/CMPUT301F25gamble/gamble-events/wiki/Scrum-Meeting-4)
+* [Scrum Meeting 5](https://github.com/CMPUT301F25gamble/gamble-events/wiki/Scrum-Meeting-5)
 
 ## Team Meetings
 * [Meeting 1](https://github.com/CMPUT301F25gamble/gamble-events/wiki/Meeting-Minutes-1)
