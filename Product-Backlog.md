@@ -1,1 +1,0 @@
-[Link to backlog](https://github.com/orgs/CMPUT301F25gamble/projects/2)
