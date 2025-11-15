@@ -15,9 +15,12 @@ Welcome to the gamble-events wiki!
 * [Database Design](https://github.com/CMPUT301F25gamble/gamble-events/wiki/Database-Design)
 * [Product Backlog](https://github.com/orgs/CMPUT301F25gamble/projects/2)
 * UI Mockup Storyboard
+   * Final 
    * [Halfway Checkpoint](https://github.com/CMPUT301F25gamble/gamble-events/wiki/Halfway-Checkpoint-UI-Storyboard)
    * [Initial](https://github.com/CMPUT301F25gamble/gamble-events/wiki/Initial-UI-Mockup-Storyboard)
-* [UML Diagram](https://github.com/CMPUT301F25gamble/gamble-events/wiki/UML-Diagram)
+* UML Diagram
+   * Final
+   * [Halfway Checkpoint](https://github.com/CMPUT301F25gamble/gamble-events/wiki/UML-Diagram)
 
 ## Scrum Meetings
 * [Scrum Meeting 1](https://github.com/CMPUT301F25gamble/gamble-events/wiki/Scrum-Meeting-1)
