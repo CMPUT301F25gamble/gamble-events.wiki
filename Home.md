@@ -38,3 +38,4 @@ Welcome to the gamble-events wiki!
 * [Meeting 6](https://github.com/CMPUT301F25gamble/gamble-events/wiki/Meeting-Minutes-6)
 * [Meeting 7](https://github.com/CMPUT301F25gamble/gamble-events/wiki/Meeting-Minutes-7)
 * [Meeting 8](https://github.com/CMPUT301F25gamble/gamble-events/wiki/Meeting-Minutes-8)
+* [Meeting 9](https://github.com/CMPUT301F25gamble/gamble-events/wiki/Meeting-Minutes-9)
