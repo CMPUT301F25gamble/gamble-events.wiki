@@ -1,14 +1,7 @@
 Welcome to the gamble-events wiki!
 
 ## Members
-| Name | GitHub Username |
-|------|-----------------|
-| Cameron | ItsKingzy |
-| Daniel | u-iDaniel |
-| Ethan | ThatOneOstrich |
-| Gaurang | GaurangBhana |
-| Heiby | heibylau |
-| Michelle | michelledeng2688 |
+Cameron, Daniel, Ethan, Gaurang, Heiby, Michelle
 
 ## Documentation
 * [CRC Cards](https://github.com/CMPUT301F25gamble/gamble-events/wiki/CRC-Cards)
