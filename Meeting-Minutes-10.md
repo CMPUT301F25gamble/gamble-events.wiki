@@ -20,7 +20,7 @@
 |------|---------------------------------|
 | Cameron | take on all admin ui work |
 | Daniel | start working on geolocation, continue working on filtering |
-| Ethan | display admin notifications |
+| Ethan | display admin notifications, link opt out notifications |
 | Gaurang | continue working on map view |
 | Heiby | work on reviewing notifications log, help with other issues |
 | Michelle | fix bugs, connect frontend to backend |
