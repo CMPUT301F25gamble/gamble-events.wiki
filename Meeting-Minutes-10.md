@@ -18,12 +18,12 @@
 ## Decisions Made
 | Name | Things to work on till Thursday |
 |------|---------------------------------|
-| Cameron |  |
-| Daniel |  |
-| Ethan |  |
-| Gaurang |  |
-| Heiby |  |
-| Michelle |  |
+| Cameron | take on all admin ui work |
+| Daniel | start working on geolocation, continue working on filtering |
+| Ethan | display admin notifications |
+| Gaurang | continue working on map view |
+| Heiby | work on reviewing notifications log, help with other issues |
+| Michelle | fix bugs, connect frontend to backend |
 
 ## Action Items
 * As per the [product backlog](https://github.com/orgs/CMPUT301F25gamble/projects/2/views/1)
