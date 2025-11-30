@@ -33,3 +33,4 @@ Cameron, Daniel, Ethan, Gaurang, Heiby, Michelle
 * [Meeting 8](https://github.com/CMPUT301F25gamble/gamble-events/wiki/Meeting-Minutes-8)
 * [Meeting 9](https://github.com/CMPUT301F25gamble/gamble-events/wiki/Meeting-Minutes-9)
 * [Meeting 10](https://github.com/CMPUT301F25gamble/gamble-events/wiki/Meeting-Minutes-10)
+* [Meeting 11](https://github.com/CMPUT301F25gamble/gamble-events/wiki/Meeting-Minutes-11)
