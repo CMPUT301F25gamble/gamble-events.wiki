@@ -1,4 +1,4 @@
-Welcome to the gamble-events wiki!
+Welcome to the Eventure wiki!
 
 ## Members
 Cameron, Daniel, Ethan, Gaurang, Heiby, Michelle
