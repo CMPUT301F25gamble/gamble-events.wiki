@@ -8,11 +8,11 @@ Cameron, Daniel, Ethan, Gaurang, Heiby, Michelle
 * [Database Design](https://github.com/CMPUT301F25gamble/gamble-events/wiki/Database-Design)
 * [Product Backlog](https://github.com/orgs/CMPUT301F25gamble/projects/2)
 * UI Mockup Storyboard
-   * Final 
+   * Final
    * [Halfway Checkpoint](https://github.com/CMPUT301F25gamble/gamble-events/wiki/Halfway-Checkpoint-UI-Storyboard)
    * [Initial](https://github.com/CMPUT301F25gamble/gamble-events/wiki/Initial-UI-Mockup-Storyboard)
 * UML Diagram
-   * Final
+   * [Final](https://github.com/CMPUT301F25gamble/gamble-events/wiki/Final-Checkpoint-UML-Diagram)
    * [Halfway Checkpoint](https://github.com/CMPUT301F25gamble/gamble-events/wiki/UML-Diagram)
 
 ## Scrum Meetings
