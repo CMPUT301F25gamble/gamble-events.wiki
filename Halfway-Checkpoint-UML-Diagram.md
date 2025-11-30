@@ -1,1 +1,3 @@
-<img width="match_parent" height="match_parent" alt="CMPUT 301 Project Part 3 UML Final drawio" src="https://github.com/CMPUT301F25gamble/gamble-events/blob/main/wiki_images/CMPUT%20301%20Project%20Part%203%20UML%20Final.png" />
+<a href="https://raw.githubusercontent.com/CMPUT301F25gamble/gamble-events/refs/heads/main/wiki_images/CMPUT%20301%20Project%20Part%203%20UML%20Final.png" target="_blank">See Full Screen</a>
+
+![alt](https://raw.githubusercontent.com/CMPUT301F25gamble/gamble-events/refs/heads/main/wiki_images/CMPUT%20301%20Project%20Part%203%20UML%20Final.png)
