@@ -1,4 +1,4 @@
-Welcome to the Eventure wiki!
+Welcome to Eventure wiki!
 
 ## Members
 Cameron, Daniel, Ethan, Gaurang, Heiby, Michelle
