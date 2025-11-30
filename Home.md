@@ -6,6 +6,7 @@ Cameron, Daniel, Ethan, Gaurang, Heiby, Michelle
 ## Documentation
 * [CRC Cards](https://github.com/CMPUT301F25gamble/gamble-events/wiki/CRC-Cards)
 * [Database Design](https://github.com/CMPUT301F25gamble/gamble-events/wiki/Database-Design)
+* Demo Video
 * [Product Backlog](https://github.com/orgs/CMPUT301F25gamble/projects/2)
 * UI Mockup Storyboard
    * Final
