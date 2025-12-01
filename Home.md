@@ -9,7 +9,7 @@ Cameron, Daniel, Ethan, Gaurang, Heiby, Michelle
 * [Demo Video](https://drive.google.com/file/d/1SwJ8N2zpdxKFyscO5xuaTjWU6pYVX8_x/view?usp=drive_link)
 * [Product Backlog](https://github.com/orgs/CMPUT301F25gamble/projects/2)
 * UI Mockup Storyboard
-   * [Final](https://github.com/CMPUT301F25gamble/gamble-events/wiki/Final-Checkpoint-UI-Storyboard)
+   * [Final](https://github.com/CMPUT301F25gamble/gamble-events/wiki/Final-UI-Storyboard)
    * [Halfway Checkpoint](https://github.com/CMPUT301F25gamble/gamble-events/wiki/Halfway-Checkpoint-UI-Storyboard)
    * [Initial](https://github.com/CMPUT301F25gamble/gamble-events/wiki/Initial-UI-Mockup-Storyboard)
 * UML Diagram
