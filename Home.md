@@ -13,7 +13,7 @@ Cameron, Daniel, Ethan, Gaurang, Heiby, Michelle
    * [Halfway Checkpoint](https://github.com/CMPUT301F25gamble/gamble-events/wiki/Halfway-Checkpoint-UI-Storyboard)
    * [Initial](https://github.com/CMPUT301F25gamble/gamble-events/wiki/Initial-UI-Mockup-Storyboard)
 * UML Diagram
-   * [Final](https://github.com/CMPUT301F25gamble/gamble-events/wiki/Final-Checkpoint-UML-Diagram)
+   * [Final](https://github.com/CMPUT301F25gamble/gamble-events/wiki/Final-UML-Diagram)
    * [Halfway Checkpoint](https://github.com/CMPUT301F25gamble/gamble-events/wiki/UML-Diagram)
 
 ## Scrum Meetings
